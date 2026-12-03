@@ -1,0 +1,43 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "temperature": 0.7,
+  "seeds_start": 0,
+  "num_tasks": 20,
+  "k_per_task": 3,
+  "total_runs": 60,
+  "passed_count": 50,
+  "failed_count": 10,
+  "pass_rate": 0.8333,
+  "tasks_with_any_pass": 19,
+  "tasks_with_both_pass_and_fail": 6,
+  "top_fail_reasons": [
+    [
+      "[exact_sum] Tổng chi tiêu là 19000, phải bằng đúng 18000.",
+      3
+    ],
+    [
+      "JSON không hợp lệ: Expecting value.",
+      2
+    ],
+    [
+      "[min_tra_no] 'tra_no' = 0, yêu cầu >= 2000.",
+      1
+    ],
+    [
+      "[max_giai_tri] 'giai_tri' = 3000, yêu cầu <= 2500.",
+      1
+    ],
+    [
+      "[max_giai_tri] 'giai_tri' = 3900, yêu cầu <= 2500.",
+      1
+    ],
+    [
+      "[max_giai_tri] 'giai_tri' = 3500, yêu cầu <= 2500.",
+      1
+    ],
+    [
+      "[exact_sum] Tổng chi tiêu là 27000, phải bằng đúng 25000.",
+      1
+    ]
+  ]
+}
